@@ -42,18 +42,15 @@ App Android (Kotlin + Jetpack Compose + Hilt + Firebase) reestructurada como **t
 
 ## 3. Conectar el proyecto de Firebase `multistoreapp-a9203`
 
-> ✅ **Listo:** `app/google-services.json` ya corresponde al proyecto `multistoreapp-a9203`
-> y contiene el cliente `com.example.papeleriaapp`. Los pasos de abajo quedan como
-> referencia por si hay que regenerar el archivo en el futuro.
 
 1. Entra a la consola: <https://console.firebase.google.com/project/multistoreapp-a9203/overview>
-2. En el menú lateral izquierdo, haz clic en el **icono de engranaje** (⚙️, esquina inferior izquierda) → **Configuración del proyecto**.
-3. Pestaña **Tus apps** → botón **añadir app** → icono **Android** (el robot verde).
+2. En el menú lateral izquierdo, haz clic en el **icono de engranaje**.
+3. Pestaña **Tus apps** → botón **añadir app** → icono **Android** 
 4. En **Nombre de paquete del paquete** escribe exactamente:
    ```
    com.example.papeleriaapp
    ```
-   > Ojo: debe coincidir al carácter con el `applicationId` de `app/build.gradle.kts`, si no, el build falla.
+   >debe coincidir al carácter con el `applicationId` de `app/build.gradle.kts`, si no, el build falla.
 5. Deja en blanco el campo de "Nombre del app" si quieres y pulsa **Registrar app**.
 6. Pulsa **Descargar google-services.json**.
 7. Reemplaza el archivo `app/google-services.json` de este proyecto por el recién descargado.
@@ -106,7 +103,7 @@ service cloud.firestore {
 
 ## 4. Productos: dos formas de cargarlos
 
-### 4.1 Desde la app (CRUD del vendedor) ✅
+### 4.1 Desde la app 
 1. Inicia sesión como **vendedor** → en la pantalla de pedidos toca el icono de **caja de productos** (arriba a la derecha).
 2. Botón **+** → completa nombre, descripción, categoría, precio y stock → **Agregar producto**.
 3. En cada producto puedes **editar** (lápiz) o **eliminar** (papelera).
